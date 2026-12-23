@@ -46,6 +46,7 @@ def create_db(path=":memory:"):
 
 
 def get_order(db, order_id):
+    order_id = order_id.strip().upper()
     row = db.execute("SELECT * FROM orders WHERE id = ?", (order_id,)).fetchone()
     return dict(row) if row else None
 
