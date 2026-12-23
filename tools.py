@@ -8,7 +8,9 @@ from db import get_order
 
 POLICY = (
     "Refunds are allowed within 30 days of the order. "
-    "After 30 days, only damage claims are considered. "
+    "After 30 days, a claim that the item arrived damaged is still eligible for review. "
+    "Recommend approve if the damage claim is believable, unsure if unclear, "
+    "and reject if there is no damage claim. "
     "Orders refunded once cannot be refunded again."
 )
 
